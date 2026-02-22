@@ -1,9 +1,10 @@
-#python -m venv venv
-#.\venv\scripts\activate
+python -m venv venv
+.\venv\scripts\activate
 
-#if fails
-#Set-ExecutionPolicy Unrestricted -Scope Process
+if fails run below command
 
-#pip install -r requiremnts.txt
+Set-ExecutionPolicy Unrestricted -Scope Process
 
-#python main.py
+pip install -r requiremnts.txt
+
+python main.py
